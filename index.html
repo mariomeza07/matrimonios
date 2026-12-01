@@ -2,39 +2,83 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
 
 <meta name="description"
-content="Reunión de Matrimonios · Acción de Gracias — 12 de diciembre de 2026, 5:00 PM, Ministerio Melki-Tzedek.">
+      content="Reunión de Matrimonios · Acción de Gracias — 12 de diciembre de 2026, 5:00 PM, Ministerio Melki-Tzedek.">
 
-<meta property="og:type" content="website">
-<meta property="og:title" content="Reunión de Matrimonios · Acción de Gracias">
+
+<!-- =====================================================
+     OPEN GRAPH — WHATSAPP / FACEBOOK / MESSENGER
+===================================================== -->
+
+<meta property="og:type"
+      content="website">
+
+<meta property="og:title"
+      content="Reunión de Matrimonios · Acción de Gracias">
+
 <meta property="og:description"
-content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek · Casual Elegante">
+      content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek · Casual Elegante">
 
-<!-- IMPORTANTE:
-     Esta URL debe apuntar a la imagen pública de tu invitación.
-     Cuando tengamos la URL definitiva de invitacion.png,
-     reemplazaremos esta dirección.
--->
+<meta property="og:url"
+      content="https://matrimonios.mamvilleda07.workers.dev/">
+
 <meta property="og:image"
-content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+      content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+
+<meta property="og:image:secure_url"
+      content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+
+<meta property="og:image:type"
+      content="image/png">
+
+<meta property="og:image:width"
+      content="1200">
+
+<meta property="og:image:height"
+      content="1200">
 
 <meta property="og:image:alt"
-content="Invitación Reunión de Matrimonios — Acción de Gracias">
+      content="Invitación Reunión de Matrimonios — Acción de Gracias">
 
-<meta name="twitter:card" content="summary_large_image">
+
+<!-- =====================================================
+     TWITTER / OTHER SOCIAL PLATFORMS
+===================================================== -->
+
+<meta name="twitter:card"
+      content="summary_large_image">
+
 <meta name="twitter:title"
-content="Reunión de Matrimonios · Acción de Gracias">
-<meta name="twitter:description"
-content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek">
-<meta name="twitter:image"
-content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+      content="Reunión de Matrimonios · Acción de Gracias">
 
-<title>Reunión de Matrimonios · Acción de Gracias</title>
+<meta name="twitter:description"
+      content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek">
+
+<meta name="twitter:image"
+      content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+
+
+<!-- =====================================================
+     CANONICAL URL
+===================================================== -->
+
+<link rel="canonical"
+      href="https://matrimonios.mamvilleda07.workers.dev/">
+
+
+<title>
+Reunión de Matrimonios · Acción de Gracias
+</title>
+
 
 <style>
+
 :root {
   --navy: #102333;
   --gold: #b98116;
@@ -63,9 +107,10 @@ body {
   overflow: hidden;
 }
 
-/* =========================
+
+/* =====================================================
    INVITACIÓN
-========================= */
+===================================================== */
 
 .invite-image {
   display: block;
@@ -73,18 +118,21 @@ body {
   height: auto;
 }
 
-/* =========================
+
+/* =====================================================
    CONFIRMACIÓN
-========================= */
+===================================================== */
 
 .confirm-section {
   padding: 38px 25px 32px;
   text-align: center;
-  background: linear-gradient(
-    135deg,
-    #fbf5eb,
-    #efe3d2
-  );
+
+  background:
+    linear-gradient(
+      135deg,
+      #fbf5eb,
+      #efe3d2
+    );
 }
 
 .mark {
@@ -102,87 +150,157 @@ body {
 .confirm-section p {
   max-width: 520px;
   margin: 0 auto 22px;
+
   font-family: Arial, sans-serif;
+
   color: var(--muted);
+
   line-height: 1.6;
+
   font-size: 15px;
 }
 
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
 .button {
   border: 0;
-  background: linear-gradient(
-    #d6a441,
-    #a86d0c
-  );
+
+  background:
+    linear-gradient(
+      #d6a441,
+      #a86d0c
+    );
+
   color: white;
+
   padding: 15px 28px;
+
   border-radius: 30px;
+
   font-size: 16px;
+
   font-weight: bold;
+
   cursor: pointer;
+
   box-shadow: 0 7px 20px #0004;
+
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: wait;
 }
 
 .share {
   margin-top: 13px;
+
   background: white;
+
   color: var(--navy);
+
   padding: 10px 20px;
+
   border-radius: 25px;
+
   border: 0;
+
   cursor: pointer;
+
   font-size: 14px;
 }
 
-/* =========================
+
+/* =====================================================
    FOOTER
-========================= */
+===================================================== */
 
 .footer {
   padding: 16px;
+
   text-align: center;
+
   color: #887b6d;
+
   font-size: 12px;
+
   background: var(--cream);
 }
 
-/* =========================
+
+/* =====================================================
    MODAL
-========================= */
+===================================================== */
 
 .modal {
   display: none;
+
   position: fixed;
+
   inset: 0;
+
   background: #071521bb;
+
   z-index: 10;
+
   padding: 20px;
+
   overflow: auto;
 }
 
 .modal.open {
   display: flex;
+
   align-items: center;
+
   justify-content: center;
 }
 
+
+/* =====================================================
+   CARD
+===================================================== */
+
 .card {
   width: min(520px, 100%);
+
   background: #faf5ed;
+
   border-radius: 22px;
+
   padding: 28px;
-  box-shadow: 0 20px 60px #0006;
+
+  box-shadow:
+    0 20px 60px #0006;
+
   position: relative;
 }
 
 .close {
   position: absolute;
+
   right: 18px;
+
   top: 14px;
+
   border: 0;
+
   background: none;
+
   font-size: 28px;
+
   color: #665;
+
   cursor: pointer;
 }
 
@@ -192,16 +310,26 @@ body {
 
 .card h2 {
   text-align: center;
+
   color: var(--navy);
+
   margin: 5px 0;
 }
 
 .card p {
   text-align: center;
+
   color: var(--muted);
+
   font-family: Arial, sans-serif;
+
   font-size: 14px;
 }
+
+
+/* =====================================================
+   FORMULARIO
+===================================================== */
 
 .field {
   margin: 18px 0;
@@ -209,72 +337,128 @@ body {
 
 .field label {
   display: block;
+
   font-family: Arial, sans-serif;
+
   font-size: 14px;
+
   font-weight: bold;
+
   margin-bottom: 7px;
 }
 
 .field input {
   width: 100%;
+
   padding: 13px;
+
   border: 1px solid #c8bcae;
+
   border-radius: 10px;
+
   background: white;
+
   font-size: 16px;
 }
 
+
+/* =====================================================
+   OPCIONES
+===================================================== */
+
 .choices {
   display: grid;
+
   gap: 10px;
 }
 
 .choice {
   display: flex;
+
   gap: 10px;
+
   align-items: center;
+
   background: white;
+
   border: 1px solid #ddd1c2;
+
   border-radius: 10px;
+
   padding: 12px;
+
   font-family: Arial, sans-serif;
+
+  cursor: pointer;
 }
 
 .choice input {
   accent-color: var(--gold);
 }
 
+
+/* =====================================================
+   BOTÓN SUBMIT
+===================================================== */
+
 .submit {
   width: 100%;
+
   margin-top: 10px;
 }
 
+
+/* =====================================================
+   MENSAJE ÉXITO
+===================================================== */
+
 .success {
   display: none;
+
   background: #e6f5dc;
+
   color: #35602a;
+
   padding: 14px;
+
   border-radius: 10px;
+
   margin-top: 15px;
+
   text-align: center;
+
   font-family: Arial, sans-serif;
+
   line-height: 1.5;
 }
 
+
+/* =====================================================
+   MENSAJE ERROR
+===================================================== */
+
 .error {
   display: none;
+
   background: #f8e1df;
+
   color: #8a2f29;
+
   padding: 12px;
+
   border-radius: 10px;
+
   margin-top: 15px;
+
   text-align: center;
+
   font-family: Arial, sans-serif;
 }
 
-/* =========================
+
+/* =====================================================
    MOBILE
-========================= */
+===================================================== */
 
 @media (max-width: 650px) {
 
@@ -302,197 +486,251 @@ body {
     padding: 24px 20px;
   }
 }
+
 </style>
+
 </head>
+
 
 <body>
 
+
 <div class="page">
 
-  <!-- =========================
-       INVITACIÓN ORIGINAL
-  ========================== -->
 
-  <img
-    class="invite-image"
-    src="invitacion.png"
-    alt="Invitación Reunión de Matrimonios — Acción de Gracias"
-  >
+<!-- =====================================================
+     IMAGEN PRINCIPAL DE LA INVITACIÓN
+===================================================== -->
 
-  <!-- =========================
-       CONFIRMACIÓN
-  ========================== -->
+<img
+  class="invite-image"
+  src="invitacion.png"
+  alt="Invitación Reunión de Matrimonios — Acción de Gracias"
+>
 
-  <section class="confirm-section">
 
-    <div class="mark">♡</div>
+<!-- =====================================================
+     SECCIÓN DE CONFIRMACIÓN
+===================================================== -->
 
-    <h2>
-      ¿Nos acompañarán?
-    </h2>
+<section class="confirm-section">
 
-    <p>
-      Confirma la asistencia de tu matrimonio
-      para ayudarnos con la organización.
-    </p>
-
-    <button
-      class="button"
-      onclick="openForm()"
-    >
-      ✓ &nbsp; CONFIRMAR ASISTENCIA
-    </button>
-
-    <br>
-
-    <button
-      class="share"
-      onclick="shareWhatsApp()"
-    >
-      Compartir por WhatsApp
-    </button>
-
-  </section>
-
-  <div class="footer">
-    Una noche para agradecer, celebrar y fortalecer el pacto del matrimonio.
+  <div class="mark">
+    ♡
   </div>
+
+  <h2>
+    ¿Nos acompañarán?
+  </h2>
+
+  <p>
+    Confirma la asistencia de tu matrimonio
+    para ayudarnos con la organización.
+  </p>
+
+
+  <button
+    class="button"
+    id="openConfirmButton"
+    onclick="openForm()"
+  >
+    ✓ &nbsp; CONFIRMAR ASISTENCIA
+  </button>
+
+
+  <br>
+
+
+  <button
+    class="share"
+    onclick="shareWhatsApp()"
+  >
+    Compartir por WhatsApp
+  </button>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<div class="footer">
+  Una noche para agradecer, celebrar y fortalecer
+  el pacto del matrimonio.
+</div>
+
 
 </div>
 
 
-<!-- =========================
+<!-- =====================================================
      MODAL DE CONFIRMACIÓN
-========================== -->
+===================================================== -->
 
 <div
   class="modal"
   id="modal"
 >
 
-  <div class="card">
-
-    <button
-      class="close"
-      onclick="closeForm()"
-      aria-label="Cerrar"
-    >
-      ×
-    </button>
-
-    <div class="mark">
-      ♡
-    </div>
-
-    <h2>
-      Confirmación de Asistencia
-    </h2>
-
-    <p>
-      Reunión de Matrimonios · Acción de Gracias
-    </p>
+<div class="card">
 
 
-    <form id="rsvp">
-
-      <div class="field">
-
-        <label for="family">
-          Apellido de la familia o matrimonio *
-        </label>
-
-        <input
-          id="family"
-          required
-          placeholder="Ej. Meza - Vallecillo"
-        >
-
-      </div>
+<button
+  class="close"
+  onclick="closeForm()"
+  aria-label="Cerrar"
+>
+  ×
+</button>
 
 
-      <div class="field">
-
-        <label>
-          ¿Asistirán a la reunión? *
-        </label>
-
-        <div class="choices">
-
-          <label class="choice">
-
-            <input
-              type="radio"
-              name="attendance"
-              value="Sí"
-              required
-            >
-
-            Sí, asistiremos
-
-          </label>
+<div class="mark">
+  ♡
+</div>
 
 
-          <label class="choice">
-
-            <input
-              type="radio"
-              name="attendance"
-              value="No"
-            >
-
-            No podremos asistir
-
-          </label>
-
-        </div>
-
-      </div>
+<h2>
+  Confirmación de Asistencia
+</h2>
 
 
-      <button
-        class="button submit"
-        type="submit"
-      >
-        CONFIRMAR
-      </button>
-
-    </form>
+<p>
+  Reunión de Matrimonios · Acción de Gracias
+</p>
 
 
-    <div
-      class="success"
-      id="success"
-    >
-      ✓ ¡Gracias! Hemos registrado su confirmación.
-    </div>
+<form id="rsvp">
 
 
-    <div
-      class="error"
-      id="error"
-    >
-      No pudimos registrar la confirmación.
-      Por favor, intenta nuevamente.
-    </div>
+<!-- =====================================================
+     MATRIMONIO
+===================================================== -->
 
-  </div>
+<div class="field">
+
+<label for="family">
+  Apellido de la familia o matrimonio *
+</label>
+
+<input
+  id="family"
+  name="family"
+  required
+  autocomplete="family-name"
+  placeholder="Ej. Meza - Vallecillo"
+>
+
+</div>
+
+
+<!-- =====================================================
+     ASISTENCIA
+===================================================== -->
+
+<div class="field">
+
+<label>
+  ¿Asistirán a la reunión? *
+</label>
+
+
+<div class="choices">
+
+
+<label class="choice">
+
+<input
+  type="radio"
+  name="attendance"
+  value="Sí"
+  required
+>
+
+Sí, asistiremos
+
+</label>
+
+
+<label class="choice">
+
+<input
+  type="radio"
+  name="attendance"
+  value="No"
+>
+
+No podremos asistir
+
+</label>
+
+
+</div>
+
+</div>
+
+
+<!-- =====================================================
+     SUBMIT
+===================================================== -->
+
+<button
+  class="button submit"
+  type="submit"
+  id="submitButton"
+>
+  CONFIRMAR
+</button>
+
+
+</form>
+
+
+<!-- =====================================================
+     ÉXITO
+===================================================== -->
+
+<div
+  class="success"
+  id="success"
+>
+  ✓ <strong>¡Gracias!</strong><br>
+  Hemos registrado su confirmación.
+</div>
+
+
+<!-- =====================================================
+     ERROR
+===================================================== -->
+
+<div
+  class="error"
+  id="error"
+>
+  No pudimos registrar la confirmación.
+  Por favor, intenta nuevamente.
+</div>
+
+
+</div>
 
 </div>
 
 
 <script>
 
-/* ==================================================
+
+/* =====================================================
    GOOGLE APPS SCRIPT
-================================================== */
+===================================================== */
 
 const GOOGLE_SCRIPT_URL =
 'https://script.google.com/macros/s/AKfycbwqY379Up7FjnmYsIngDcCmmkCFr15sonlwQ6y5L6vVy1UDvIyU7lVBKVmKURktSuia/exec';
 
 
-/* ==================================================
-   ABRIR / CERRAR FORMULARIO
-================================================== */
+/* =====================================================
+   ABRIR FORMULARIO
+===================================================== */
 
 function openForm() {
 
@@ -502,6 +740,11 @@ function openForm() {
     .add('open');
 
 }
+
+
+/* =====================================================
+   CERRAR FORMULARIO
+===================================================== */
 
 function closeForm() {
 
@@ -513,34 +756,52 @@ function closeForm() {
 }
 
 
-/* ==================================================
+/* =====================================================
    COMPARTIR POR WHATSAPP
-================================================== */
+===================================================== */
 
 function shareWhatsApp() {
 
-  const text = `💍 Reunión de Matrimonios · Acción de Gracias
+  const url = location.origin + location.pathname;
 
-📅 Sábado 12 de diciembre de 2026
-🕔 5:00 PM
-📍 Ministerio Melki-Tzedek
-👔 Casual Elegante
+  const text =
+`💍 Reunión de Matrimonios · Acción de Gracias
+
+Te invitamos a compartir con nosotros esta noche especial.
 
 Confirma tu asistencia aquí:
-${location.href}`;
+${url}`;
 
-  const url =
+  const whatsappUrl =
     'https://wa.me/?text=' +
     encodeURIComponent(text);
 
-  window.open(url, '_blank');
+  window.open(
+    whatsappUrl,
+    '_blank'
+  );
 
 }
 
 
-/* ==================================================
+/* =====================================================
+   CERRAR MODAL AL HACER CLICK FUERA
+===================================================== */
+
+document
+  .getElementById('modal')
+  .addEventListener('click', function(e) {
+
+    if (e.target === this) {
+      closeForm();
+    }
+
+  });
+
+
+/* =====================================================
    ENVÍO DEL FORMULARIO
-================================================== */
+===================================================== */
 
 document
   .getElementById('rsvp')
@@ -548,10 +809,31 @@ document
 
     e.preventDefault();
 
+
     const form = e.target;
 
     const button =
-      form.querySelector('button[type="submit"]');
+      document.getElementById('submitButton');
+
+    const success =
+      document.getElementById('success');
+
+    const error =
+      document.getElementById('error');
+
+
+    /* -----------------------------------------------
+       LIMPIAR MENSAJES
+    ----------------------------------------------- */
+
+    success.style.display = 'none';
+
+    error.style.display = 'none';
+
+
+    /* -----------------------------------------------
+       OBTENER DATOS
+    ----------------------------------------------- */
 
     const family =
       document
@@ -559,13 +841,32 @@ document
         .value
         .trim();
 
-    const attendance =
-      document
-        .querySelector(
-          'input[name="attendance"]:checked'
-        )
-        .value;
 
+    const attendanceElement =
+      document.querySelector(
+        'input[name="attendance"]:checked'
+      );
+
+
+    if (!family || !attendanceElement) {
+
+      error.textContent =
+        'Completa todos los campos antes de confirmar.';
+
+      error.style.display = 'block';
+
+      return;
+
+    }
+
+
+    const attendance =
+      attendanceElement.value;
+
+
+    /* -----------------------------------------------
+       DATOS PARA GOOGLE SHEETS
+    ----------------------------------------------- */
 
     const data = {
 
@@ -576,20 +877,14 @@ document
     };
 
 
-    const success =
-      document.getElementById('success');
-
-    const error =
-      document.getElementById('error');
-
-
-    success.style.display = 'none';
-    error.style.display = 'none';
-
+    /* -----------------------------------------------
+       EVITAR DOBLE ENVÍO
+    ----------------------------------------------- */
 
     button.disabled = true;
 
-    button.textContent = 'REGISTRANDO...';
+    button.textContent =
+      'REGISTRANDO...';
 
 
     try {
@@ -606,10 +901,15 @@ document
               'text/plain;charset=utf-8'
           },
 
-          body: JSON.stringify(data)
+          body:
+            JSON.stringify(data)
         }
       );
 
+
+      /* ---------------------------------------------
+         MOSTRAR CONFIRMACIÓN
+      --------------------------------------------- */
 
       form.style.display = 'none';
 
@@ -618,17 +918,29 @@ document
 
     } catch (err) {
 
+      /* ---------------------------------------------
+         ERROR
+      --------------------------------------------- */
+
       button.disabled = false;
 
-      button.textContent = 'CONFIRMAR';
+      button.textContent =
+        'CONFIRMAR';
 
-      error.style.display = 'block';
+
+      error.textContent =
+        'No pudimos registrar la confirmación. Por favor, intenta nuevamente.';
+
+      error.style.display =
+        'block';
 
     }
 
   });
 
+
 </script>
+
 
 </body>
 </html>

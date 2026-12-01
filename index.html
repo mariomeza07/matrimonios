@@ -39,11 +39,76 @@
 <div class="modal" id="modal"><div class="card"><button class="close" onclick="closeForm()">×</button><div class="mark">♡</div><h2>Confirmación de Asistencia</h2><p>Reunión de Matrimonios · Acción de Gracias</p>
 <form id="rsvp"><div class="field"><label>Apellido de la familia o matrimonio *</label><input id="family" required placeholder="Ej. Meza - Vallecillo"/></div><div class="field"><label>¿Asistirán a la reunión? *</label><div class="choices"><label class="choice"><input type="radio" name="attendance" value="Sí, asistiremos (2 personas)" required/> Sí, asistiremos (2 personas)</label><label class="choice"><input type="radio" name="attendance" value="No podremos asistir"/> No podremos asistir</label></div></div><button class="button submit" type="submit">CONFIRMAR</button></form><div class="success" id="success">✓ ¡Gracias! Hemos registrado su confirmación.</div><div class="counter" id="counter"></div></div></div>
 <script>
-// Para almacenamiento real, pega aquí la URL de tu Google Apps Script Web App.
-const GOOGLE_SCRIPT_URL = '';
-function openForm(){document.getElementById('modal').classList.add('open')}
-function closeForm(){document.getElementById('modal').classList.remove('open')}
-function shareWhatsApp(){const text='💍 Reunión de Matrimonios · Acción de Gracias\n\n📅 Sábado 12 de diciembre de 2026\n🕔 5:00 PM\n📍 Ministerio Melki-Tzedek\n👔 Casual Elegante\n\nConfirma tu asistencia aquí: '+location.href;window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank')}
-document.getElementById('rsvp').addEventListener('submit',async e=>{e.preventDefault();const family=document.getElementById('family').value.trim();const attendance=document.querySelector('input[name="attendance"]:checked').value;const data={family,attendance,timestamp:new Date().toISOString()};
-try{if(GOOGLE_SCRIPT_URL){await fetch(GOOGLE_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});}else{let list=JSON.parse(localStorage.getItem('rsvp_matrimonios')||'[]');list.push(data);localStorage.setItem('rsvp_matrimonios',JSON.stringify(list));}document.getElementById('rsvp').style.display='none';document.getElementById('success').style.display='block';}catch(err){alert('No se pudo registrar la confirmación. Intenta nuevamente.')}});
+const GOOGLE_SCRIPT_URL =
+'https://script.google.com/macros/s/AKfycbwqY379Up7FjnmYsIngDcCmmkCFr15sonlwQ6y5L6vVy1UDvIyU7lVBKVmKURktSuia/exec';
+
+function openForm(){
+  document.getElementById('modal').classList.add('open');
+}
+
+function closeForm(){
+  document.getElementById('modal').classList.remove('open');
+}
+
+function shareWhatsApp(){
+  const text =
+`💍 Reunión de Matrimonios · Acción de Gracias
+
+📅 Sábado 12 de diciembre de 2026
+🕔 5:00 PM
+📍 Ministerio Melki-Tzedek
+👔 Casual Elegante
+
+Confirma tu asistencia aquí:
+${location.href}`;
+
+  window.open(
+    'https://wa.me/?text=' + encodeURIComponent(text),
+    '_blank'
+  );
+}
+
+document.getElementById('rsvp').addEventListener('submit', async e => {
+  e.preventDefault();
+
+  const button = e.target.querySelector('button[type="submit"]');
+  const family = document.getElementById('family').value.trim();
+  const attendance =
+    document.querySelector('input[name="attendance"]:checked').value;
+
+  const persons =
+    attendance.startsWith('Sí') ? 2 : 0;
+
+  const data = {
+    matrimonio: family,
+    asistencia: attendance,
+    personas: persons
+  };
+
+  button.disabled = true;
+  button.textContent = 'REGISTRANDO...';
+
+  try {
+    await fetch(GOOGLE_SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: {
+        'Content-Type': 'text/plain;charset=utf-8'
+      },
+      body: JSON.stringify(data)
+    });
+
+    document.getElementById('rsvp').style.display = 'none';
+    document.getElementById('success').style.display = 'block';
+
+  } catch (err) {
+
+    button.disabled = false;
+    button.textContent = 'CONFIRMAR';
+
+    alert(
+      'No se pudo registrar la confirmación. Intenta nuevamente.'
+    );
+  }
+});
 </script></body></html>

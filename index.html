@@ -1,76 +1,74 @@
 ```html
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
 
 <meta charset="UTF-8">
 
-<meta name="viewport"
-      content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <meta name="description"
-      content="Reunión de Matrimonios · Acción de Gracias — 12 de diciembre de 2026, 5:00 PM, Ministerio Melki-Tzedek.">
+content="Reunión de Matrimonios · Acción de Gracias — 12 de diciembre de 2026, 5:00 PM, Ministerio Melki-Tzedek.">
 
 
 <!-- =====================================================
-     OPEN GRAPH — WHATSAPP / FACEBOOK / MESSENGER
+     OPEN GRAPH - WHATSAPP / FACEBOOK
 ===================================================== -->
 
-<meta property="og:type"
-      content="website">
+<meta property="og:type" content="website">
 
 <meta property="og:title"
-      content="Reunión de Matrimonios · Acción de Gracias">
+content="Reunión de Matrimonios · Acción de Gracias">
 
 <meta property="og:description"
-      content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek · Casual Elegante">
+content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek · Casual Elegante">
 
 <meta property="og:url"
-      content="https://matrimonios.mamvilleda07.workers.dev/">
+content="https://matrimonios.mamvilleda07.workers.dev/">
 
 <meta property="og:image"
-      content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+content="https://matrimonios.mamvilleda07.workers.dev/invitacion-whatsapp.png">
 
 <meta property="og:image:secure_url"
-      content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+content="https://matrimonios.mamvilleda07.workers.dev/invitacion-whatsapp.png">
 
 <meta property="og:image:type"
-      content="image/png">
+content="image/png">
 
 <meta property="og:image:width"
-      content="1200">
+content="1200">
 
 <meta property="og:image:height"
-      content="1200">
+content="1200">
 
 <meta property="og:image:alt"
-      content="Invitación Reunión de Matrimonios — Acción de Gracias">
+content="Invitación Reunión de Matrimonios — Acción de Gracias">
 
 
 <!-- =====================================================
-     TWITTER / OTHER SOCIAL PLATFORMS
+     TWITTER
 ===================================================== -->
 
 <meta name="twitter:card"
-      content="summary_large_image">
+content="summary_large_image">
 
 <meta name="twitter:title"
-      content="Reunión de Matrimonios · Acción de Gracias">
+content="Reunión de Matrimonios · Acción de Gracias">
 
 <meta name="twitter:description"
-      content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek">
+content="12 de diciembre de 2026 · 5:00 PM · Ministerio Melki-Tzedek">
 
 <meta name="twitter:image"
-      content="https://matrimonios.mamvilleda07.workers.dev/invitacion.png">
+content="https://matrimonios.mamvilleda07.workers.dev/invitacion-whatsapp.png">
 
 
 <!-- =====================================================
-     CANONICAL URL
+     CANONICAL
 ===================================================== -->
 
 <link rel="canonical"
-      href="https://matrimonios.mamvilleda07.workers.dev/">
-
+href="https://matrimonios.mamvilleda07.workers.dev/">
 
 <title>
 Reunión de Matrimonios · Acción de Gracias
@@ -79,145 +77,221 @@ Reunión de Matrimonios · Acción de Gracias
 
 <style>
 
-:root {
-  --navy: #102333;
-  --gold: #b98116;
-  --cream: #f8f1e5;
-  --text: #1f1c18;
-  --muted: #756d63;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: #e8e0d4;
-  font-family: Georgia, "Times New Roman", serif;
-  color: var(--text);
-}
-
-.page {
-  max-width: 900px;
-  margin: 0 auto;
-  min-height: 100vh;
-  background: var(--cream);
-  box-shadow: 0 10px 45px #0002;
-  overflow: hidden;
-}
-
-
 /* =====================================================
-   INVITACIÓN
+   VARIABLES
 ===================================================== */
 
-.invite-image {
-  display: block;
-  width: 100%;
-  height: auto;
+:root {
+    --navy: #102333;
+    --gold: #b98116;
+    --cream: #f8f1e5;
+    --text: #1f1c18;
+    --muted: #756d63;
 }
 
 
 /* =====================================================
-   CONFIRMACIÓN
+   RESET
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+    margin: 0;
+
+    background: #e8e0d4;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    color: var(--text);
+}
+
+
+/* =====================================================
+   CONTENEDOR
+===================================================== */
+
+.page {
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    min-height: 100vh;
+
+    background: var(--cream);
+
+    box-shadow:
+        0 10px 45px #0002;
+
+    overflow: hidden;
+
+}
+
+
+/* =====================================================
+   IMAGEN PRINCIPAL
+===================================================== */
+
+.invitation {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+
+/* =====================================================
+   SECCIÓN CONFIRMACIÓN
 ===================================================== */
 
 .confirm-section {
-  padding: 38px 25px 32px;
-  text-align: center;
 
-  background:
-    linear-gradient(
-      135deg,
-      #fbf5eb,
-      #efe3d2
-    );
+    padding:
+        38px 25px 34px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fbf5eb,
+            #efe3d2
+        );
 }
+
 
 .mark {
-  font-size: 30px;
-  color: var(--gold);
-  margin-bottom: 5px;
+
+    font-size: 30px;
+
+    color: var(--gold);
+
+    margin-bottom: 5px;
+
 }
+
 
 .confirm-section h2 {
-  color: var(--navy);
-  font-size: 27px;
-  margin: 5px 0 8px;
+
+    color: var(--navy);
+
+    font-size: 27px;
+
+    margin:
+        5px 0 8px;
+
 }
 
+
 .confirm-section p {
-  max-width: 520px;
-  margin: 0 auto 22px;
 
-  font-family: Arial, sans-serif;
+    max-width: 550px;
 
-  color: var(--muted);
+    margin:
+        0 auto 23px;
 
-  line-height: 1.6;
+    font-family: Arial, sans-serif;
 
-  font-size: 15px;
+    color: var(--muted);
+
+    line-height: 1.6;
+
+    font-size: 15px;
+
 }
 
 
 /* =====================================================
-   BOTONES
+   BOTÓN PRINCIPAL
 ===================================================== */
 
 .button {
-  border: 0;
 
-  background:
-    linear-gradient(
-      #d6a441,
-      #a86d0c
-    );
+    border: 0;
 
-  color: white;
+    background:
+        linear-gradient(
+            #d6a441,
+            #a86d0c
+        );
 
-  padding: 15px 28px;
+    color: white;
 
-  border-radius: 30px;
+    padding:
+        15px 30px;
 
-  font-size: 16px;
+    border-radius: 30px;
 
-  font-weight: bold;
+    font-size: 16px;
 
-  cursor: pointer;
+    font-weight: bold;
 
-  box-shadow: 0 7px 20px #0004;
+    cursor: pointer;
 
-  transition:
-    transform 0.15s ease,
-    opacity 0.15s ease;
+    box-shadow:
+        0 7px 20px #0004;
+
+    transition:
+        transform 0.15s ease,
+        opacity 0.15s ease;
+
 }
+
 
 .button:hover {
-  transform: translateY(-1px);
+
+    transform:
+        translateY(-1px);
+
 }
+
 
 .button:disabled {
-  opacity: 0.7;
-  cursor: wait;
+
+    opacity: 0.65;
+
+    cursor: wait;
+
 }
 
+
+/* =====================================================
+   BOTÓN WHATSAPP
+===================================================== */
+
 .share {
-  margin-top: 13px;
 
-  background: white;
+    margin-top: 13px;
 
-  color: var(--navy);
+    background: white;
 
-  padding: 10px 20px;
+    color: var(--navy);
 
-  border-radius: 25px;
+    padding:
+        10px 22px;
 
-  border: 0;
+    border-radius: 25px;
 
-  cursor: pointer;
+    border: 0;
 
-  font-size: 14px;
+    cursor: pointer;
+
+    font-size: 14px;
+
 }
 
 
@@ -226,15 +300,17 @@ body {
 ===================================================== */
 
 .footer {
-  padding: 16px;
 
-  text-align: center;
+    padding: 17px;
 
-  color: #887b6d;
+    text-align: center;
 
-  font-size: 12px;
+    color: #887b6d;
 
-  background: var(--cream);
+    font-size: 12px;
+
+    background: var(--cream);
+
 }
 
 
@@ -243,122 +319,155 @@ body {
 ===================================================== */
 
 .modal {
-  display: none;
 
-  position: fixed;
+    display: none;
 
-  inset: 0;
+    position: fixed;
 
-  background: #071521bb;
+    inset: 0;
 
-  z-index: 10;
+    background:
+        rgba(7, 21, 33, 0.73);
 
-  padding: 20px;
+    z-index: 1000;
 
-  overflow: auto;
+    padding: 20px;
+
+    overflow-y: auto;
+
 }
 
+
 .modal.open {
-  display: flex;
 
-  align-items: center;
+    display: flex;
 
-  justify-content: center;
+    align-items: center;
+
+    justify-content: center;
+
 }
 
 
 /* =====================================================
-   CARD
+   CARD FORMULARIO
 ===================================================== */
 
 .card {
-  width: min(520px, 100%);
 
-  background: #faf5ed;
+    width:
+        min(520px, 100%);
 
-  border-radius: 22px;
+    background:
+        #faf5ed;
 
-  padding: 28px;
+    border-radius: 22px;
 
-  box-shadow:
-    0 20px 60px #0006;
+    padding: 28px;
 
-  position: relative;
+    box-shadow:
+        0 20px 60px #0006;
+
+    position: relative;
+
 }
+
 
 .close {
-  position: absolute;
 
-  right: 18px;
+    position: absolute;
 
-  top: 14px;
+    right: 18px;
 
-  border: 0;
+    top: 14px;
 
-  background: none;
+    border: 0;
 
-  font-size: 28px;
+    background: transparent;
 
-  color: #665;
+    font-size: 29px;
 
-  cursor: pointer;
+    color: #665;
+
+    cursor: pointer;
+
 }
+
 
 .card .mark {
-  text-align: center;
+
+    text-align: center;
+
 }
+
 
 .card h2 {
-  text-align: center;
 
-  color: var(--navy);
+    text-align: center;
 
-  margin: 5px 0;
+    color: var(--navy);
+
+    margin:
+        5px 0 7px;
+
 }
 
+
 .card p {
-  text-align: center;
 
-  color: var(--muted);
+    text-align: center;
 
-  font-family: Arial, sans-serif;
+    color: var(--muted);
 
-  font-size: 14px;
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
 }
 
 
 /* =====================================================
-   FORMULARIO
+   CAMPOS
 ===================================================== */
 
 .field {
-  margin: 18px 0;
+
+    margin:
+        18px 0;
+
 }
+
 
 .field label {
-  display: block;
 
-  font-family: Arial, sans-serif;
+    display: block;
 
-  font-size: 14px;
+    font-family: Arial, sans-serif;
 
-  font-weight: bold;
+    font-size: 14px;
 
-  margin-bottom: 7px;
+    font-weight: bold;
+
+    margin-bottom: 7px;
+
 }
 
+
 .field input {
-  width: 100%;
 
-  padding: 13px;
+    width: 100%;
 
-  border: 1px solid #c8bcae;
+    padding: 13px;
 
-  border-radius: 10px;
+    border:
+        1px solid #c8bcae;
 
-  background: white;
+    border-radius: 10px;
 
-  font-size: 16px;
+    background: white;
+
+    font-size: 16px;
+
 }
 
 
@@ -367,92 +476,112 @@ body {
 ===================================================== */
 
 .choices {
-  display: grid;
 
-  gap: 10px;
+    display: grid;
+
+    gap: 10px;
+
 }
+
 
 .choice {
-  display: flex;
 
-  gap: 10px;
+    display: flex;
 
-  align-items: center;
+    gap: 10px;
 
-  background: white;
+    align-items: center;
 
-  border: 1px solid #ddd1c2;
+    background: white;
 
-  border-radius: 10px;
+    border:
+        1px solid #ddd1c2;
 
-  padding: 12px;
+    border-radius: 10px;
 
-  font-family: Arial, sans-serif;
+    padding: 12px;
 
-  cursor: pointer;
+    font-family: Arial, sans-serif;
+
+    cursor: pointer;
+
 }
 
+
 .choice input {
-  accent-color: var(--gold);
+
+    accent-color:
+        var(--gold);
+
 }
 
 
 /* =====================================================
-   BOTÓN SUBMIT
+   SUBMIT
 ===================================================== */
 
 .submit {
-  width: 100%;
 
-  margin-top: 10px;
+    width: 100%;
+
+    margin-top: 10px;
+
 }
 
 
 /* =====================================================
-   MENSAJE ÉXITO
+   SUCCESS
 ===================================================== */
 
 .success {
-  display: none;
 
-  background: #e6f5dc;
+    display: none;
 
-  color: #35602a;
+    background:
+        #e6f5dc;
 
-  padding: 14px;
+    color:
+        #35602a;
 
-  border-radius: 10px;
+    padding: 15px;
 
-  margin-top: 15px;
+    border-radius: 10px;
 
-  text-align: center;
+    margin-top: 15px;
 
-  font-family: Arial, sans-serif;
+    text-align: center;
 
-  line-height: 1.5;
+    font-family: Arial, sans-serif;
+
+    line-height: 1.5;
+
 }
 
 
 /* =====================================================
-   MENSAJE ERROR
+   ERROR
 ===================================================== */
 
 .error {
-  display: none;
 
-  background: #f8e1df;
+    display: none;
 
-  color: #8a2f29;
+    background:
+        #f8e1df;
 
-  padding: 12px;
+    color:
+        #8a2f29;
 
-  border-radius: 10px;
+    padding: 13px;
 
-  margin-top: 15px;
+    border-radius: 10px;
 
-  text-align: center;
+    margin-top: 15px;
 
-  font-family: Arial, sans-serif;
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+
 }
 
 
@@ -462,29 +591,44 @@ body {
 
 @media (max-width: 650px) {
 
-  .confirm-section {
-    padding: 30px 18px 26px;
-  }
+    .confirm-section {
 
-  .confirm-section h2 {
-    font-size: 24px;
-  }
+        padding:
+            30px 18px 28px;
 
-  .confirm-section p {
-    font-size: 14px;
-  }
+    }
 
-  .button {
-    width: 100%;
-  }
+    .confirm-section h2 {
 
-  .share {
-    width: 100%;
-  }
+        font-size: 24px;
 
-  .card {
-    padding: 24px 20px;
-  }
+    }
+
+    .confirm-section p {
+
+        font-size: 14px;
+
+    }
+
+    .button {
+
+        width: 100%;
+
+    }
+
+    .share {
+
+        width: 100%;
+
+    }
+
+    .card {
+
+        padding:
+            24px 20px;
+
+    }
+
 }
 
 </style>
@@ -499,54 +643,62 @@ body {
 
 
 <!-- =====================================================
-     IMAGEN PRINCIPAL DE LA INVITACIÓN
+     INVITACIÓN
+     
+     IMPORTANTE:
+     Esta imagen contiene toda la información del evento.
+     No repetimos fecha, hora, lugar, etc. debajo.
 ===================================================== -->
 
 <img
-  class="invite-image"
-  src="invitacion.png"
-  alt="Invitación Reunión de Matrimonios — Acción de Gracias"
+    class="invitation"
+    src="invitacion.png"
+    alt="Invitación Reunión de Matrimonios — Acción de Gracias"
 >
 
 
 <!-- =====================================================
-     SECCIÓN DE CONFIRMACIÓN
+     CONFIRMACIÓN
 ===================================================== -->
 
 <section class="confirm-section">
 
-  <div class="mark">
-    ♡
-  </div>
-
-  <h2>
-    ¿Nos acompañarán?
-  </h2>
-
-  <p>
-    Confirma la asistencia de tu matrimonio
-    para ayudarnos con la organización.
-  </p>
+    <div class="mark">
+        ♡
+    </div>
 
 
-  <button
-    class="button"
-    id="openConfirmButton"
-    onclick="openForm()"
-  >
-    ✓ &nbsp; CONFIRMAR ASISTENCIA
-  </button>
+    <h2>
+        ¿Nos acompañarán?
+    </h2>
 
 
-  <br>
+    <p>
+        Confirma la asistencia de tu matrimonio
+        para ayudarnos con la organización.
+    </p>
 
 
-  <button
-    class="share"
-    onclick="shareWhatsApp()"
-  >
-    Compartir por WhatsApp
-  </button>
+    <button
+        id="openConfirmButton"
+        class="button"
+        type="button"
+        onclick="openForm()"
+    >
+        ✓ &nbsp; CONFIRMAR ASISTENCIA
+    </button>
+
+
+    <br>
+
+
+    <button
+        class="share"
+        type="button"
+        onclick="shareWhatsApp()"
+    >
+        Compartir por WhatsApp
+    </button>
 
 </section>
 
@@ -556,8 +708,10 @@ body {
 ===================================================== -->
 
 <div class="footer">
-  Una noche para agradecer, celebrar y fortalecer
-  el pacto del matrimonio.
+
+    Una noche para agradecer, celebrar y fortalecer
+    el pacto del matrimonio.
+
 </div>
 
 
@@ -565,151 +719,147 @@ body {
 
 
 <!-- =====================================================
-     MODAL DE CONFIRMACIÓN
+     MODAL
 ===================================================== -->
 
 <div
-  class="modal"
-  id="modal"
+    class="modal"
+    id="modal"
 >
 
 <div class="card">
 
 
-<button
-  class="close"
-  onclick="closeForm()"
-  aria-label="Cerrar"
->
-  ×
-</button>
+    <button
+        class="close"
+        type="button"
+        onclick="closeForm()"
+        aria-label="Cerrar"
+    >
+        ×
+    </button>
 
 
-<div class="mark">
-  ♡
-</div>
+    <div class="mark">
+        ♡
+    </div>
 
 
-<h2>
-  Confirmación de Asistencia
-</h2>
+    <h2>
+        Confirmación de Asistencia
+    </h2>
 
 
-<p>
-  Reunión de Matrimonios · Acción de Gracias
-</p>
+    <p>
+        Reunión de Matrimonios · Acción de Gracias
+    </p>
 
 
-<form id="rsvp">
+    <!-- =================================================
+         FORMULARIO
+    ================================================= -->
+
+    <form id="rsvp">
 
 
-<!-- =====================================================
-     MATRIMONIO
-===================================================== -->
+        <!-- MATRIMONIO -->
 
-<div class="field">
+        <div class="field">
 
-<label for="family">
-  Apellido de la familia o matrimonio *
-</label>
+            <label for="family">
+                Apellido de la familia o matrimonio *
+            </label>
 
-<input
-  id="family"
-  name="family"
-  required
-  autocomplete="family-name"
-  placeholder="Ej. Meza - Vallecillo"
->
+            <input
+                id="family"
+                name="family"
+                type="text"
+                required
+                autocomplete="family-name"
+                placeholder="Ej. Meza - Vallecillo"
+            >
 
-</div>
-
-
-<!-- =====================================================
-     ASISTENCIA
-===================================================== -->
-
-<div class="field">
-
-<label>
-  ¿Asistirán a la reunión? *
-</label>
+        </div>
 
 
-<div class="choices">
+        <!-- ASISTENCIA -->
+
+        <div class="field">
+
+            <label>
+                ¿Asistirán a la reunión? *
+            </label>
 
 
-<label class="choice">
-
-<input
-  type="radio"
-  name="attendance"
-  value="Sí"
-  required
->
-
-Sí, asistiremos
-
-</label>
+            <div class="choices">
 
 
-<label class="choice">
+                <label class="choice">
 
-<input
-  type="radio"
-  name="attendance"
-  value="No"
->
+                    <input
+                        type="radio"
+                        name="attendance"
+                        value="Sí"
+                        required
+                    >
 
-No podremos asistir
+                    Sí, asistiremos
 
-</label>
-
-
-</div>
-
-</div>
+                </label>
 
 
-<!-- =====================================================
-     SUBMIT
-===================================================== -->
+                <label class="choice">
 
-<button
-  class="button submit"
-  type="submit"
-  id="submitButton"
->
-  CONFIRMAR
-</button>
+                    <input
+                        type="radio"
+                        name="attendance"
+                        value="No"
+                    >
 
+                    No podremos asistir
 
-</form>
+                </label>
 
 
-<!-- =====================================================
-     ÉXITO
-===================================================== -->
+            </div>
 
-<div
-  class="success"
-  id="success"
->
-  ✓ <strong>¡Gracias!</strong><br>
-  Hemos registrado su confirmación.
-</div>
+        </div>
 
 
-<!-- =====================================================
-     ERROR
-===================================================== -->
+        <!-- BOTÓN -->
 
-<div
-  class="error"
-  id="error"
->
-  No pudimos registrar la confirmación.
-  Por favor, intenta nuevamente.
-</div>
+        <button
+            class="button submit"
+            type="submit"
+            id="submitButton"
+        >
+            CONFIRMAR
+        </button>
+
+
+    </form>
+
+
+    <!-- ÉXITO -->
+
+    <div
+        class="success"
+        id="success"
+    >
+        ✓ <strong>¡Gracias!</strong><br>
+        Hemos registrado su confirmación.
+    </div>
+
+
+    <!-- ERROR -->
+
+    <div
+        class="error"
+        id="error"
+    >
+        No pudimos registrar la confirmación.
+        Por favor, intenta nuevamente.
+    </div>
 
 
 </div>
@@ -725,7 +875,7 @@ No podremos asistir
 ===================================================== */
 
 const GOOGLE_SCRIPT_URL =
-'https://script.google.com/macros/s/AKfycbwqY379Up7FjnmYsIngDcCmmkCFr15sonlwQ6y5L6vVy1UDvIyU7lVBKVmKURktSuia/exec';
+"https://script.google.com/macros/s/AKfycbwqY379Up7FjnmYsIngDcCmmkCFr15sonlwQ6y5L6vVy1UDvIyU7lVBKVmKURktSuia/exec";
 
 
 /* =====================================================
@@ -734,10 +884,10 @@ const GOOGLE_SCRIPT_URL =
 
 function openForm() {
 
-  document
-    .getElementById('modal')
-    .classList
-    .add('open');
+    document
+        .getElementById("modal")
+        .classList
+        .add("open");
 
 }
 
@@ -748,55 +898,86 @@ function openForm() {
 
 function closeForm() {
 
-  document
-    .getElementById('modal')
-    .classList
-    .remove('open');
+    document
+        .getElementById("modal")
+        .classList
+        .remove("open");
 
 }
 
 
 /* =====================================================
-   COMPARTIR POR WHATSAPP
+   CERRAR AL HACER CLICK FUERA
+===================================================== */
+
+document
+    .getElementById("modal")
+    .addEventListener(
+        "click",
+        function(event) {
+
+            if (
+                event.target === this
+            ) {
+
+                closeForm();
+
+            }
+
+        }
+    );
+
+
+/* =====================================================
+   ESCAPE PARA CERRAR
+===================================================== */
+
+document.addEventListener(
+    "keydown",
+    function(event) {
+
+        if (
+            event.key === "Escape"
+        ) {
+
+            closeForm();
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   COMPARTIR WHATSAPP
 ===================================================== */
 
 function shareWhatsApp() {
 
-  const url = location.origin + location.pathname;
+    const url =
+        "https://matrimonios.mamvilleda07.workers.dev/";
 
-  const text =
+    const text =
 `💍 Reunión de Matrimonios · Acción de Gracias
 
-Te invitamos a compartir con nosotros esta noche especial.
+📅 12 de diciembre de 2026
+🕔 5:00 PM
+📍 Ministerio Melki-Tzedek
+👔 Casual Elegante
 
 Confirma tu asistencia aquí:
 ${url}`;
 
-  const whatsappUrl =
-    'https://wa.me/?text=' +
-    encodeURIComponent(text);
+    const whatsapp =
+        "https://wa.me/?text=" +
+        encodeURIComponent(text);
 
-  window.open(
-    whatsappUrl,
-    '_blank'
-  );
+    window.open(
+        whatsapp,
+        "_blank"
+    );
 
 }
-
-
-/* =====================================================
-   CERRAR MODAL AL HACER CLICK FUERA
-===================================================== */
-
-document
-  .getElementById('modal')
-  .addEventListener('click', function(e) {
-
-    if (e.target === this) {
-      closeForm();
-    }
-
-  });
 
 
 /* =====================================================
@@ -804,144 +985,177 @@ document
 ===================================================== */
 
 document
-  .getElementById('rsvp')
-  .addEventListener('submit', async function(e) {
+    .getElementById("rsvp")
+    .addEventListener(
+        "submit",
+        async function(event) {
 
-    e.preventDefault();
-
-
-    const form = e.target;
-
-    const button =
-      document.getElementById('submitButton');
-
-    const success =
-      document.getElementById('success');
-
-    const error =
-      document.getElementById('error');
+            event.preventDefault();
 
 
-    /* -----------------------------------------------
-       LIMPIAR MENSAJES
-    ----------------------------------------------- */
-
-    success.style.display = 'none';
-
-    error.style.display = 'none';
+            const family =
+                document
+                    .getElementById("family")
+                    .value
+                    .trim();
 
 
-    /* -----------------------------------------------
-       OBTENER DATOS
-    ----------------------------------------------- */
-
-    const family =
-      document
-        .getElementById('family')
-        .value
-        .trim();
+            const attendanceElement =
+                document.querySelector(
+                    'input[name="attendance"]:checked'
+                );
 
 
-    const attendanceElement =
-      document.querySelector(
-        'input[name="attendance"]:checked'
-      );
+            const button =
+                document.getElementById(
+                    "submitButton"
+                );
 
 
-    if (!family || !attendanceElement) {
-
-      error.textContent =
-        'Completa todos los campos antes de confirmar.';
-
-      error.style.display = 'block';
-
-      return;
-
-    }
+            const success =
+                document.getElementById(
+                    "success"
+                );
 
 
-    const attendance =
-      attendanceElement.value;
+            const error =
+                document.getElementById(
+                    "error"
+                );
 
 
-    /* -----------------------------------------------
-       DATOS PARA GOOGLE SHEETS
-    ----------------------------------------------- */
+            /* -----------------------------------------
+               VALIDACIÓN
+            ----------------------------------------- */
 
-    const data = {
+            if (
+                !family ||
+                !attendanceElement
+            ) {
 
-      matrimonio: family,
+                error.textContent =
+                    "Completa todos los campos antes de confirmar.";
 
-      asistencia: attendance
+                error.style.display =
+                    "block";
 
-    };
+                return;
 
-
-    /* -----------------------------------------------
-       EVITAR DOBLE ENVÍO
-    ----------------------------------------------- */
-
-    button.disabled = true;
-
-    button.textContent =
-      'REGISTRANDO...';
+            }
 
 
-    try {
+            const attendance =
+                attendanceElement.value;
 
-      await fetch(
-        GOOGLE_SCRIPT_URL,
-        {
-          method: 'POST',
 
-          mode: 'no-cors',
+            /* -----------------------------------------
+               DATOS
+            ----------------------------------------- */
 
-          headers: {
-            'Content-Type':
-              'text/plain;charset=utf-8'
-          },
+            const data = {
 
-          body:
-            JSON.stringify(data)
+                matrimonio:
+                    family,
+
+                asistencia:
+                    attendance,
+
+                fecha:
+                    new Date().toLocaleString(
+                        "es-HN"
+                    )
+
+            };
+
+
+            /* -----------------------------------------
+               ESTADO BOTÓN
+            ----------------------------------------- */
+
+            button.disabled = true;
+
+            button.textContent =
+                "REGISTRANDO...";
+
+
+            error.style.display =
+                "none";
+
+
+            try {
+
+
+                /*
+                 * Google Apps Script recibe
+                 * el JSON mediante POST.
+                 */
+
+                await fetch(
+                    GOOGLE_SCRIPT_URL,
+                    {
+
+                        method:
+                            "POST",
+
+                        mode:
+                            "no-cors",
+
+                        headers: {
+                            "Content-Type":
+                                "text/plain;charset=utf-8"
+                        },
+
+                        body:
+                            JSON.stringify(data)
+
+                    }
+                );
+
+
+                /* -------------------------------------
+                   MOSTRAR ÉXITO
+                ------------------------------------- */
+
+                document
+                    .getElementById("rsvp")
+                    .style.display =
+                    "none";
+
+
+                success.style.display =
+                    "block";
+
+
+            } catch (err) {
+
+
+                /* -------------------------------------
+                   ERROR
+                ------------------------------------- */
+
+                button.disabled =
+                    false;
+
+                button.textContent =
+                    "CONFIRMAR";
+
+
+                error.textContent =
+                    "No pudimos registrar la confirmación. Por favor, intenta nuevamente.";
+
+                error.style.display =
+                    "block";
+
+            }
+
         }
-      );
-
-
-      /* ---------------------------------------------
-         MOSTRAR CONFIRMACIÓN
-      --------------------------------------------- */
-
-      form.style.display = 'none';
-
-      success.style.display = 'block';
-
-
-    } catch (err) {
-
-      /* ---------------------------------------------
-         ERROR
-      --------------------------------------------- */
-
-      button.disabled = false;
-
-      button.textContent =
-        'CONFIRMAR';
-
-
-      error.textContent =
-        'No pudimos registrar la confirmación. Por favor, intenta nuevamente.';
-
-      error.style.display =
-        'block';
-
-    }
-
-  });
+    );
 
 
 </script>
 
 
 </body>
+
 </html>
 ```
